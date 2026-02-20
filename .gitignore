@@ -1,0 +1,22 @@
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build/package artifacts
+build/
+dist/
+*.spec.bak
+
+# Runtime and local outputs
+logs/
+reports/
+storage/
+destino_uploads/
+pruebas/**/*.pdf
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
