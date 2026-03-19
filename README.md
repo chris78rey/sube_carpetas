@@ -96,3 +96,14 @@ Configurar servidor/token sin recompilar:
 - `GET /health`
 - `POST /api/v1/compare-manifest`
 - `POST /api/v1/upload-folder` (multipart con `files` + `relative_paths`)
+
+## Ramas del repositorio
+
+| Rama | Descripción |
+|------|-------------|
+| `master` | Rama principal con el código base estable. |
+
+Para listar todas las ramas actuales:
+```bash
+git branch -a
+```
