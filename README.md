@@ -96,3 +96,28 @@ Configurar servidor/token sin recompilar:
 - `GET /health`
 - `POST /api/v1/compare-manifest`
 - `POST /api/v1/upload-folder` (multipart con `files` + `relative_paths`)
+
+## Ramas del repositorio
+
+| Rama | Descripción |
+|------|-------------|
+| `master` | Rama principal con el código base estable. |
+
+Para listar todas las ramas actuales:
+```bash
+git branch -a
+```
+
+## Última actualización
+
+| Campo | Valor |
+|-------|-------|
+| Fecha | 19 de marzo de 2026 |
+| Día   | Jueves |
+| Hora  | 13:05 UTC |
+| Commit | `21b7e9c` — docs: add repository branches section to README.md |
+
+Para consultar siempre la última edición del repositorio:
+```bash
+git log -1 --format="Commit: %h%nFecha: %ad%nMensaje: %s" --date=format:"%A %d de %B de %Y, %H:%M UTC"
+```
